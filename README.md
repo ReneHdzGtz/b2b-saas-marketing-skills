@@ -1,5 +1,7 @@
 # B2B SaaS Marketing Skills for Claude Code & OpenClaw
 
+![B2B SaaS Marketing Skills](./cover.svg)
+
 A complete marketing stack for B2B SaaS marketers — 10 skills covering every stage from strategy to reporting.
 
 ## Skills
